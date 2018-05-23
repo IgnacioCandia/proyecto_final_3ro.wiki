@@ -1,0 +1,1 @@
+panteamiento del problema
